@@ -1,6 +1,6 @@
 # Description
-Went through some of the requirements for the project.  
-Planned some of our framework and development language options.  
+We went through some of the requirements for the project.  
+We planned some of our framework and development language options.  
 Frontend options:  
 * _**React (Typescript)**_
 * Angular
