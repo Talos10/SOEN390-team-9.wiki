@@ -10,9 +10,7 @@ Topics:
   * Frameworks
   * Unit testing -> Backend
 * Older meetings (Jason)
-* Long term plans (Backlog)
-  * UI mockups
-  * Backend user endpoints
-  * Logger
-  * Test
-  * Docker
+* Long term plans (Sebastien)
+  * Present release plan
+  * Present future sprint
+* Questions?
