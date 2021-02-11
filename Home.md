@@ -8,4 +8,12 @@ We also provide links to important documents.
 
 [Backlog](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/board?repos=331083496)
 
-[Mockups & Wireframes](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=110%3A585) (Need to login to see everything).
+### Mockups & Wireframes
+
+(You need to login into Figma too see everything)
+
+- [Components](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=0%3A1) - A list of reusable components used throughout the application. 
+- [Partials](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=12%3A114) - Sections used on many pages.
+- [Login](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=15%3A497)
+- [Inventory](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=15%3A1139)
+- [Admin](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=110%3A608)
