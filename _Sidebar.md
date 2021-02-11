@@ -9,5 +9,5 @@
     * [Sprint1 Meeting3](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-01-28-2021)
     * [Sprint1 Meeting4](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-02-02-2021)
     * [Sprint2 Meeting1](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-02-04-2021)
- * [Grades]
+ * Grades
     * [Grade Sprint1](https://github.com/Talos10/SOEN390-team-9/wiki/Grade---Sprint-1)
