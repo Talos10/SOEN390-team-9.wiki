@@ -18,7 +18,7 @@ We also provide links to important documents.
 - [Inventory](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=15%3A1139)
 - [Admin](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=110%3A608)
 
-### Diagrams
+### Diagrams (TODO)
 
 - [Front-End](https://drive.google.com/file/d/1It0XHG3-58OLrN3krXZwYWsELgX2Uap4/view?usp=sharing)
 - [Back-End](https://drive.google.com/file/d/169TKkIxWOB5oyiRKXYwGVH2c5-jZaIrE/view?usp=sharing)
