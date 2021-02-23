@@ -4,9 +4,12 @@ In here, we provide continuous update on team and TA meetings.
 
 We also provide links to important documents.
 
-### Links
+### Documentation
 
-[Backlog](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/board?repos=331083496)
+[Backlog](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/board?repos=331083496)  
+[Risk Management Plan](https://docs.google.com/document/d/1sf8XDRTqtdZ94jHfkonIrdFh1v3U6A8R2YhGFm0EYO0/edit?usp=sharing)  
+[Risk List](https://docs.google.com/document/d/1OVV6XmGWnh9orQewEdsuOq6CzNSQpfWF4SBT4NBY6fY/edit?usp=sharing)  
+[Software Architecture Document](https://drive.google.com/file/d/1KSG3oF_GqB58Z5V0dtL1IrsNocOYhweE/view?usp=sharing)  
 
 ### Mockups & Wireframes
 
