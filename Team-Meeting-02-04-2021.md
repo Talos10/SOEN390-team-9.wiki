@@ -62,3 +62,4 @@ Finished - semi-finished relation table:
 * Cosmin (Frontend product tabs)
 * Patrick (Frontend + then help where ever is needed)
 * David (Frontend + then help where ever is needed)
+* Sebastien (Create routes + then help where ever is needed)
