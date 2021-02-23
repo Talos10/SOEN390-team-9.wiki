@@ -1,5 +1,4 @@
   * [Home](https://github.com/Talos10/SOEN390-team-9/wiki)
-  * [Documentation](https://github.com/Talos10/SOEN390-team-9/wiki/Documentation) 
   * [TA Meetings](https://github.com/Talos10/SOEN390-team-9/wiki/TA-Meetings)
     * [Sprint1 Meeting1](https://github.com/Talos10/SOEN390-team-9/wiki/TA-Meeting-01-21-2021)
     * [Sprint1 Meeting2](https://github.com/Talos10/SOEN390-team-9/wiki/TA-Meeting-01-28-2021)
