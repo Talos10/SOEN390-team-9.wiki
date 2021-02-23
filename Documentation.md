@@ -1,4 +1,4 @@
-On this page, we present all the documentation needed for the sprints.
+On this page, we present all the documentation needed for the sprints [TO ADD].
 This includes:
 * Software Architecture Document (SAD) 
 * Risk Management Plan (RMP)
