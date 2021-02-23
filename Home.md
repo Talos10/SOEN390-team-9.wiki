@@ -10,6 +10,7 @@ We also provide links to important documents.
 [Risk Management Plan](https://docs.google.com/document/d/1sf8XDRTqtdZ94jHfkonIrdFh1v3U6A8R2YhGFm0EYO0/edit?usp=sharing)  
 [Risk List](https://docs.google.com/document/d/1OVV6XmGWnh9orQewEdsuOq6CzNSQpfWF4SBT4NBY6fY/edit?usp=sharing)  
 [Software Architecture Document](https://drive.google.com/file/d/1KSG3oF_GqB58Z5V0dtL1IrsNocOYhweE/view?usp=sharing)  
+[Testing Plan](https://docs.google.com/document/d/1JhVZs4FRCw5Jlh-1I9hy0LupHngQZQsGwBBrIkctIQk/edit?usp=sharing)
 
 ### Mockups & Wireframes
 
