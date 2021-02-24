@@ -10,3 +10,5 @@
 ## Testing Coverage
 
 ## Release plan 
+
+## Mockups of Sprint 2
