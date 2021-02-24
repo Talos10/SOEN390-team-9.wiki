@@ -4,6 +4,8 @@ In here, we provide continuous update on team and TA meetings.
 
 We also provide links to important documents.
 
+To see the Sprint 2 recap - [Click here]()
+
 ### Documentation
 
 [Backlog](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/board?repos=331083496)  
