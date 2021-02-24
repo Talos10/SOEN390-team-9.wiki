@@ -5,6 +5,8 @@
 
 ### Back-end class diagram
 
+### Use-case diagrams
+
 ## Testing Coverage
 
 ## Release plan 
