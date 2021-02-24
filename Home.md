@@ -26,5 +26,5 @@ We also provide links to important documents.
 ### Diagrams (TODO)
 
 - [Front-End](https://drive.google.com/file/d/1It0XHG3-58OLrN3krXZwYWsELgX2Uap4/view?usp=sharing)
-- [Back-End](https://drive.google.com/file/d/169TKkIxWOB5oyiRKXYwGVH2c5-jZaIrE/view?usp=sharing)
+- [Back-End](https://drive.google.com/drive/folders/192Vne_IMC2KybQnHQtrA6f3mlkfsZeBP)
 - [Database](https://drive.google.com/file/d/1a_PXM1hO8T5y4Z00UB7UusKDs4wXibcP/view?usp=sharing)
