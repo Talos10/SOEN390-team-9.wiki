@@ -42,3 +42,24 @@ Total: 50 points to complete
 
 
 ## Mockups of Sprint 2
+
+### Inventory
+
+#### Summary
+![Summary Desktop](https://raw.githubusercontent.com/Talos10/SOEN390-team-9/main/docs/Sprint%202%20documentation/Mockups/Inventory/Summary_Desktop.png)
+
+#### Add Item 
+![Add Item](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/Mockups/Inventory/Add_Item_Desktop.png?raw=true)
+
+### Admin 
+![Admin](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/Mockups/Admin/Accounts_Desktop.png?raw=true)
+
+### Planning
+#### Events
+![Events](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/Mockups/Planning/Planning%20(Desktop).png?raw=true)
+
+#### Add Event
+![Add Event](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/Mockups/Planning/Planning%20-%20Add%20Event%20(Desktop).png?raw=true)
+
+#### Add Goal
+![Add Goal](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/Mockups/Planning/Planning%20-%20Add%20Goal%20(Desktop).png?raw=true)
