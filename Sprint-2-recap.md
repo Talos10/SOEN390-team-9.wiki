@@ -1,3 +1,4 @@
+This is a recap of what we have done in Sprint 2. For the complete documents, visit the[home page](https://github.com/Talos10/SOEN390-team-9/wiki/home)
 ## Diagrams
 ### ER diagram
 
