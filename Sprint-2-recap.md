@@ -16,6 +16,8 @@ At the start of Sprint 2, we planned to achieve the following Epics with respect
 - Sign up/Log in (Admin page) - 5 points
 - Inventory - 37 points
 
+Total: 42 points planned
+
 During the sprint, at the TA's demand, we added a story to add a password email recovery service to the Sign up/Log in Epic.
 We also had the time to add the backend logic to the epic Orders/Manufacturing.
 Therefore, we finished the sprint with the following breakdown:
