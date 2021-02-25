@@ -9,6 +9,30 @@
 
 ## Testing Coverage
 
-## Release plan 
+## Release plan
+
+At the start of Sprint 2, we planned to achieve the following Epics with respective story points:
+- Sign up/Log in (Admin page) - 5 points
+- Inventory - 37 points
+
+During the sprint, at the TA's demand, we added a story to add a password email recovery service to the Sign up/Log in Epic.
+We also had the time to add the backend logic to the epic Orders/Manufacturing.
+Therefore, we finished the sprint with the following breakdown:
+- Sign up/Log in (Admin page + Password email recover) - 11 points
+- Inventory - 37 points
+- Orders/Manufacturing (backend logic) - 3 points
+
+Total: 51 points completed
+
+For Sprint 3, we plan to achieve the following Epics:
+- Orders/Manufacturing - 15 points
+- Planning - 14 points
+- Sales (backend logic) - 21 points
+
+Total: 50 points to complete
+
+### Roadmap
+
+
 
 ## Mockups of Sprint 2
