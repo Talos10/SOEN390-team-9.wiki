@@ -50,8 +50,7 @@ For Sprint 3, we plan to achieve the following Epics:
 Total: 50 points to complete
 
 ### Roadmap
-
-
+![Roadmap](https://raw.githubusercontent.com/Talos10/SOEN390-team-9/main/docs/Sprint%202%20documentation/Roadmap.png)
 
 ## Mockups of Sprint 2
 
