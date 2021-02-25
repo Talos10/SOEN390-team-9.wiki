@@ -11,7 +11,19 @@ This is a recap of what we have done in Sprint 2. For the complete list of docum
 
 ### Use-case diagrams
 
-## Testing Coverage
+
+## Testing Plan
+* The test plan did not change from last sprint you can find it [here](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%201%20documentation/Testing%20Plan.pdf)
+
+### Test Coverage
+* The results of this week's test coverage in the backend
+![coverage results](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/coverage-results.png)
+* This gives a coverage of above 80% which is a 60% improvement from last sprint
+
+### New linter
+* Added a linter in the frontend and the backend
+* The linter is [PrettierJs](https://prettier.io/)
+* There's now a lint check in the continuous integration pipeline
 
 ## Release plan
 
@@ -38,7 +50,6 @@ For Sprint 3, we plan to achieve the following Epics:
 Total: 50 points to complete
 
 ### Roadmap
-![Roadmap](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/Roadmap.png?raw=true)
 
 
 
