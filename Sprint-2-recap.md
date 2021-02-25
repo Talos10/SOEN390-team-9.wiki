@@ -3,9 +3,11 @@ This is a recap of what we have done in Sprint 2. For the complete list of docum
 ### ER diagram
 ![ER Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/ER%20diagram/ER_Diagram.png?raw=true)
 
-### Front-end class diagram
+### Front-end components diagram
+![Front End](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/frontend-diagram.png)
 
 ### Back-end class diagram
+![Back end diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/backend-diagram.png)
 
 ### Use-case diagrams
 
