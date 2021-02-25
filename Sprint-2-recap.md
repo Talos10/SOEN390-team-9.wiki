@@ -9,8 +9,8 @@ This is a recap of what we have done in Sprint 2. For the complete list of docum
 ### Back-end class diagram
 ![Back end diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/backend-diagram.png)
 
-### Use-case diagrams
-
+### Use-case diagram
+![Use case diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%202%20documentation/UseCaseDiagram.png)
 
 ## Testing Plan
 * The test plan did not change from last sprint you can find it [here](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%201%20documentation/Testing%20Plan.pdf)
