@@ -18,7 +18,6 @@ This is a recap of what we have done in Sprint 3. For the complete list of docum
 
 
 ### Roadmap
-![Roadmap](https://raw.githubusercontent.com/Talos10/SOEN390-team-9/main/docs/Sprint%202%20documentation/Roadmap.png)
 
 ## Mockups of Sprint 2
 
