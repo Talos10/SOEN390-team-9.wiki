@@ -13,6 +13,7 @@
     * [Sprint2 Meeting1](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-02-04-2021)
     * [Sprint2 Meeting2](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-02-23-2021)
     * [Sprint 2 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-2-recap)
+    * [Sprint3 Meeting1](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-03-12-2021)
     * [Sprint3 Meeting2](https://github.com/Talos10/SOEN390-team-9/wiki/Team-Meeting-03-16-2021)
     * [Sprint 3 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-3-recap)
   * Documentation
