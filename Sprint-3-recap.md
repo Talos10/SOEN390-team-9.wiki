@@ -19,5 +19,5 @@ This is a recap of what we have done in Sprint 3. For the complete list of docum
 
 ### Roadmap
 
-## Mockups of Sprint 2
+## Mockups of Sprint 3
 
