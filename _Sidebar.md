@@ -18,7 +18,14 @@
     * [Sprint 2 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-2-recap)
     * [Sprint 3 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-3-recap)
   * Documentation
-    * [Risk Management Plan](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%201%20documentation/Risk%20Management%20Plan.pdf)
+    * [Frontend Class Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Front-End.png)
+    * [Backend Class Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ERP%20Back-End.png)
+    * [Risk Management Plan](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Risk%20Management%20Plan.pdf)
+    * [Risk List](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Risks%20List.pdf)
+    * [Roadmap](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Roadmap_sprint3.png)
+    * [Software Architecture](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Software%20Architecture%20Description.docx.pdf)
+    * [Use Case Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Use-Case-Diagram.png)
+
  * Grades
     * [Grade Sprint1](https://github.com/Talos10/SOEN390-team-9/wiki/Grade---Sprint-1)
  
