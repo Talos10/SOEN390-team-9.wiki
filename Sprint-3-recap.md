@@ -8,6 +8,7 @@ This is a recap of what we have done in Sprint 3. For the complete list of docum
 ### Back-end class diagram
 
 ### Use-case diagram
+![Use-case diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Use-Case-Diagram.png)
 
 ## Testing Plan
 * Moved the CI/CD pipeline from Travis CI to github action
