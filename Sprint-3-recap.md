@@ -36,8 +36,7 @@ We finished the sprint with the following epics achieved:
 * Hosting - 2 points
 * Total: 52 points completed
 
-But, we had also logged bugs along the route that we fixed.
-9 bugs for a total of 10 points.
+But we also resolved 9 bugs for a total of 10 points.
 
 Sprint 3 total points: 62.
 
