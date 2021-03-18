@@ -36,9 +36,9 @@ We finished the sprint with the following epics achieved:
 * Total: 50 points completed
 
 But, we had also logged bugs along the route that we fixed.
-8 bugs for a total of 9 points.
+9 bugs for a total of 10 points.
 
-Sprint 3 total points: 59.
+Sprint 3 total points: 60.
 
 
 For Sprint 4, we plan to achieve the following Epics:
@@ -48,7 +48,7 @@ For Sprint 4, we plan to achieve the following Epics:
 * Accounting - 11 points
 * Total: 46 points to complete
 
-And we also have bugs to fix, we hope to fix all bugs for this sprint 4 release.
+And we also have bugs to fix, we will try to fix all bugs for this sprint 4 release.
 
 ### Roadmap
 
