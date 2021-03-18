@@ -28,6 +28,7 @@ We also provide links to important documents.
 - [Manufacturing](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/?node-id=537%3A0)
 - [Sales](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/?node-id=567%3A2340)
 - [Scheduling](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/?node-id=621%3A2596)
+- [Accounting](https://www.figma.com/file/VMLY38N09kTVQ1jLLEcZw5/ERP-Software-Mockups?node-id=621%3A2597)
 
 ### Diagrams
 
