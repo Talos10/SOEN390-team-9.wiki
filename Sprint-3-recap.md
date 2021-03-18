@@ -1,6 +1,7 @@
 This is a recap of what we have done in Sprint 3. For the complete list of documents, visit the [home page](https://github.com/Talos10/SOEN390-team-9/wiki/home)
 ## Diagrams
 ### ER diagram
+![ER Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ER%20diagram/ER_Diagram.png)
 
 ### Front-end components diagram
 
