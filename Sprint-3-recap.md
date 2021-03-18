@@ -58,3 +58,30 @@ And we also have bugs to fix, we will try to fix all bugs for this sprint 4 rele
 
 ## Mockups of Sprint 3
 
+### Accounting
+#### Accounting Main Page
+
+### Manufacturing
+#### Create Order
+#### Manufacturing
+#### New Production
+#### Order Info
+
+### Planning
+#### Planning page
+#### Add Event
+#### Add Goal
+
+### Sales
+#### Create New Order without customer
+#### Create New Order
+#### Customer Creation Page
+#### Order Info Page
+#### Sales Customer Page
+#### Sales Main Page
+
+### Scheduling
+#### Scheduling main page 1
+#### Scheduling main page 2
+#### Machine Scheduling
+
