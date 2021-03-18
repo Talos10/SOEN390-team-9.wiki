@@ -33,4 +33,4 @@ We also provide links to important documents.
 
 - [Front-End](https://drive.google.com/file/d/1It0XHG3-58OLrN3krXZwYWsELgX2Uap4/view?usp=sharing)
 - [Back-End](https://drive.google.com/file/d/1CcSsM_BNvE3Di12cnfMhmZE5OhP7_Xzc/view?usp=sharing)
-- [Database](https://drive.google.com/file/d/1a_PXM1hO8T5y4Z00UB7UusKDs4wXibcP/view?usp=sharing)
+- [Database](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ER%20diagram/ER_Diagram.png)
