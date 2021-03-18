@@ -51,6 +51,7 @@ For Sprint 4, we plan to achieve the following Epics:
 And we also have bugs to fix, we will try to fix all bugs for this sprint 4 release.
 
 ### Roadmap
+![Roadmap](https://raw.githubusercontent.com/Talos10/SOEN390-team-9/main/docs/Sprint%303%30documentation/Roadmap_sprint3.png)
 
 ## Mockups of Sprint 3
 
