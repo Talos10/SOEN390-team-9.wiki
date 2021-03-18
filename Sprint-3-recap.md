@@ -82,14 +82,23 @@ And we also have bugs to fix, we will try to fix all bugs for this sprint 4 rele
 
 ### Sales
 #### Create New Order without customer
+![Create New Order without customer](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Sales/Create%20New%20Order%20Page%20-%20without%20customer.png)
 #### Create New Order
+![Create New Order](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Sales/Create%20New%20Order%20Page.png)
 #### Customer Creation Page
+![Customer Creation Page](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Sales/Customer%20Creation%20Page.png)
 #### Order Info Page
+![Order Info Page](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Sales/Order%20Info%20Page.png)
 #### Sales Customer Page
+![Sales Customer Page](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Sales/Sales%20Customer%20Page.png)
 #### Sales Main Page
+![Sales Main Page](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Sales/Sales%20Main%20Page.png)
 
 ### Scheduling
 #### Scheduling main page 1
+![Scheduling main page 1](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Scheduling/Scheduling%20Main%20Page.png)
 #### Scheduling main page 2
+![Scheduling main page 2](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Scheduling/Scheduling%20Main%20Page-1.png)
 #### Machine Scheduling
+![Machine Scheduling](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Mockups/Scheduling/Machine%20scheduling.png)
 
