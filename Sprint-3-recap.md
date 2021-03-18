@@ -23,7 +23,9 @@ This is a recap of what we have done in Sprint 3. For the complete list of docum
 * The test plan did not change from the last sprint you can find it [here](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%201%20documentation/Testing%20Plan.pdf)
 
 ### Test Coverage
-
+* The results of this week's test coverage in the backend
+![coverage results](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/coverage-results.png)
+* This gives a coverage of above 88% which is very similar to the last sprint.
 
 ## Release plan
 At the start of Sprint 3, we planned to achieve the following Epics with respective story points:
