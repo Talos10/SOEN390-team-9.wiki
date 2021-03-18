@@ -33,13 +33,13 @@ We finished the sprint with the following epics achieved:
 * Orders/Manufacturing - 15 points
 * Planning - 14 points
 * Sales (backend logic) - 21 points
-* Total: 50 points completed
+* Hosting - 2 points
+* Total: 52 points completed
 
 But, we had also logged bugs along the route that we fixed.
 9 bugs for a total of 10 points.
 
-Sprint 3 total points: 60.
-
+Sprint 3 total points: 62.
 
 For Sprint 4, we plan to achieve the following Epics:
 
