@@ -4,13 +4,13 @@ This is a recap of what we have done in Sprint 4. For the complete list of docum
 ![ER Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/ER_Diagram.png)
 
 ### Front-end components diagram
-![Front-end Diagram]()
+![Front-end Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/ERP%20Front-End.png)
 
 ### Back-end class diagram
-![Back-end class diagram]()
+![Back-end class diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/ERP%20Back-End.png)
 
 ### Use-case diagram
-![Use-case diagram]()
+![Use-case diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/use-case-diagram.png)
 
 ## Testing Plan
 * There are 4 phases in the pipeline (Naming Convention, Linting, Build & Test, Deploy)
