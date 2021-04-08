@@ -28,23 +28,21 @@ This is a recap of what we have done in Sprint 4. For the complete list of docum
 * This gives a coverage of above 88% which is very similar to the last sprint.
 
 ## Release plan
-At the start of Sprint 3, we planned to achieve the following Epics with respective story points:
-* Orders/Manufacturing - 15 points
-* Planning - 14 points
-* Sales (backend logic) - 21 points
-* Total: 50 points to complete
+At the start of Sprint 4, we planned to achieve the following Epics with respective story points:
+
+* Sales (Frontend) - 23 points
+* Scheduling - 12 points
+* Accounting - 11 points
+* Total: 46 points to complete
 
 We finished the sprint with the following epics achieved:
 
-* Orders/Manufacturing - 15 points
-* Planning - 14 points
-* Sales (backend logic) - 21 points
-* Hosting - 2 points
-* Total: 52 points completed
-
-But we also resolved 9 bugs for a total of 10 points.
-
-Sprint 3 total points: 62.
+* Sales (Frontend) - 23 points
+* Scheduling - 12 points
+* Accounting - 14 points
+* Enhancement - 8 points
+* Bug - 2 points
+* Total: 59 points completed
 
 For Sprint 5, we plan to finish the whole backlog:
 
