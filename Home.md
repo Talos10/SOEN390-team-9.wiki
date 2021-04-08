@@ -1,6 +1,6 @@
 # Welcome to the SOEN390-team-9 wiki!  
 
-Link to website **in case you missed it**: [Supreme ERP](erp-supreme.web.app/)
+Link to website **in case you missed it**: [Supreme ERP](https://www.erp-supreme.web.app/)
 
 In here, we provide continuous update on team and TA meetings.
 
