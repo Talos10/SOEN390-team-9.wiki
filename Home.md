@@ -11,9 +11,9 @@ We also provide links to important documents.
 ### Documentation
 
 [Backlog](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/board?repos=331083496)  
-[Risk Management Plan](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Risk%20Management%20Plan.pdf)  
-[Risk List](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Risks%20List.pdf)  
-[Software Architecture Document](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Software%20Architecture%20Description.docx.pdf)  
+[Risk Management Plan](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/Risk%20Management%20Plan.pdf)  
+[Risk List](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/Risks%20List.pdf)  
+[Software Architecture Document](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/Software%20Architecture%20Description.docx.pdf)  
 [Testing Plan](https://docs.google.com/document/d/1JhVZs4FRCw5Jlh-1I9hy0LupHngQZQsGwBBrIkctIQk/edit?usp=sharing)  
 [Release Plan](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/roadmap)
 
