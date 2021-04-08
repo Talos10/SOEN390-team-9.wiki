@@ -17,7 +17,7 @@
   * Sprint recaps
     * [Sprint 2 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-2-recap)
     * [Sprint 3 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-3-recap)
-    * [Sprint 4 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-4---Recap)
+    * [Sprint 4 - Recap](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-4-recap)
   * Documentation
     * [Frontend Class Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Front-End.png)
     * [Backend Class Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ERP%20Back-End.png)
