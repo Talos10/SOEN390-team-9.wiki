@@ -1,16 +1,16 @@
 This is a recap of what we have done in Sprint 4. For the complete list of documents, visit the [home page](https://github.com/Talos10/SOEN390-team-9/wiki/home)
 ## Diagrams
 ### ER diagram
-![ER Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ER%20diagram/ER_Diagram.png)
+![ER Diagram]()
 
 ### Front-end components diagram
-![Front-end Diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Front-End.png)
+![Front-end Diagram]()
 
 ### Back-end class diagram
-![Back-end class diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ERP%20Back-End.png)
+![Back-end class diagram]()
 
 ### Use-case diagram
-![Use-case diagram](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/Use-Case-Diagram.png)
+![Use-case diagram]()
 
 ## Testing Plan
 * Moved the CI/CD pipeline from Travis CI to github action
