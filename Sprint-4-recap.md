@@ -46,8 +46,8 @@ We finished the sprint with the following epics achieved:
 
 For Sprint 5, we plan to finish the whole backlog:
 
-* 1 ![feature](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/168)  - 3 points
-* 1 ![bug](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/170)- 1 point
+* 1 [feature](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/168)  - 3 points
+* 1 [bug](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/170)- 1 point
 
 
 
