@@ -13,18 +13,16 @@ This is a recap of what we have done in Sprint 4. For the complete list of docum
 ![Use-case diagram]()
 
 ## Testing Plan
-* Moved the CI/CD pipeline from Travis CI to github action
 * There are 4 phases in the pipeline (Naming Convention, Linting, Build & Test, Deploy)
 * Naming convention checks if the branch name and commit message follow the defined convention
 * Linting checks for code format
 * Build and Test builds the application and then tests it
 * Deploy is triggered on push if there were changes in either the frontend or the backend
-* Although we changed pipeline and added some checks, the Test Plan remains the same as we have not added new tests
 * The test plan did not change from the last sprint you can find it [here](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%201%20documentation/Testing%20Plan.pdf)
 
 ### Test Coverage
 * The results of this week's test coverage in the backend
-![coverage results](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/coverage-results.png)
+![coverage results](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/coverage-results.png)
 * This gives a coverage of above 88% which is very similar to the last sprint.
 
 ## Release plan
