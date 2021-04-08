@@ -46,12 +46,11 @@ But we also resolved 9 bugs for a total of 10 points.
 
 Sprint 3 total points: 62.
 
-For Sprint 4, we plan to achieve the following Epics:
+For Sprint 5, we plan to finish the whole backlog:
 
-* Sales (Frontend) - 23 points
-* Scheduling - 12 points
-* Accounting - 11 points
-* Total: 46 points to complete
+* 1 ![feature](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/168)  - 3 points
+* 1 ![bug](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/170)- 1 point
 
-And we also have bugs to fix, we will try to fix all bugs for this sprint 4 release.
+
+
 
