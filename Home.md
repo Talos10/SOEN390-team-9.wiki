@@ -35,5 +35,5 @@ We also provide links to important documents.
 ### Diagrams
 
 - [Front-End](https://drive.google.com/file/d/1It0XHG3-58OLrN3krXZwYWsELgX2Uap4/view?usp=sharing)
-- [Back-End](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ERP%20Back-End.png)
-- [Database](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%203%20documentation/ER%20diagram/ER_Diagram.png)
+- [Back-End](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/ERP%20Back-End.png)
+- [Database](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/ER_Diagram.png)
