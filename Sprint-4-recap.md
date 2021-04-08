@@ -47,6 +47,7 @@ For Sprint 5, we plan to finish the whole backlog:
 * 1 [feature](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/168)  - 3 points
 * 1 [bug](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/issues/talos10/soen390-team-9/170)- 1 point
 
-
+### Roadmap
+![Roadmap](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/release_plan.png?raw=true)
 
 
