@@ -15,8 +15,8 @@ We also provide links to important documents.
 [Risk List](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/Risks%20List.pdf)  
 [Software Architecture Document](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%204%20documentation/Software%20Architecture%20Description.docx.pdf)  
 [Testing Plan](https://docs.google.com/document/d/1JhVZs4FRCw5Jlh-1I9hy0LupHngQZQsGwBBrIkctIQk/edit?usp=sharing)  
-[Release Plan](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/roadmap)
-[Post Mortem](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%205%20documentation/Postmortem.pdf)  
+[Release Plan](https://app.zenhub.com/workspaces/soen-390-team9-600f2cb8e89bfd001808bc56/roadmap)  
+[Post Mortem](https://github.com/Talos10/SOEN390-team-9/blob/main/docs/Sprint%205%20documentation/Postmortem.pdf)
 
 ### Mockups & Wireframes
 
