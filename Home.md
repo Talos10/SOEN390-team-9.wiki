@@ -6,7 +6,7 @@ In here, we provide continuous update on team and TA meetings.
 
 We also provide links to important documents.
 
-**To see the Sprint 4 recap - [Click here](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-4-recap)**
+**To see the Sprint 5 recap - [Click here](https://github.com/Talos10/SOEN390-team-9/wiki/Sprint-5-recap)**
 
 ### Documentation
 
